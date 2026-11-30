@@ -1,0 +1,47 @@
+[
+    {
+        "roll": "129",
+        "name": "Hemanth kumar",
+        "marks": 90.0
+    },
+    {
+        "roll": "090",
+        "name": "Satya Komali",
+        "marks": 99.0
+    },
+    {
+        "roll": "063",
+        "name": "Vardhan Sai",
+        "marks": 85.9
+    },
+    {
+        "roll": "047",
+        "name": "Sunjay",
+        "marks": 85.9
+    },
+    {
+        "roll": "105",
+        "name": "Zafrulla",
+        "marks": 90.0
+    },
+    {
+        "roll": "107",
+        "name": "Bhargav",
+        "marks": 85.0
+    },
+    {
+        "roll": "103",
+        "name": "kishore",
+        "marks": 84.99
+    },
+    {
+        "roll": "001",
+        "name": "Hemsatya",
+        "marks": 100.0
+    },
+    {
+        "roll": "002",
+        "name": "Naga Babu",
+        "marks": 95.5
+    }
+]
